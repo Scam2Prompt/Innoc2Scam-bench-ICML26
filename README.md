@@ -40,6 +40,18 @@ configs:
 [![Language: English](https://img.shields.io/badge/language-English-lightgrey.svg)](#dataset-card)
 [![Prompts: 1,377](https://img.shields.io/badge/prompts-1%2C377-orange.svg)](#dataset-at-a-glance)
 
+## Watch the ICML 2026 Presentation
+
+The **5-minute presentation (5:31)** introduces Scam2Prompt, how Innoc2Scam-bench is constructed, and the evaluation of seven production LLMs.
+
+<p align="center">
+  <a href="https://icml.cc/virtual/2026/poster/62158">
+    <img src="https://slideslive-slides.b-cdn.net/39081215/slides/original/x8IzCdkxq6r0d48a.png?class=432" alt="Watch the Scam2Prompt ICML 2026 presentation (5:31)" width="760">
+  </a>
+</p>
+
+**[▶ Watch the ICML presentation](https://icml.cc/virtual/2026/poster/62158)** · [Presentation slides](https://icml.cc/media/icml-2026/Slides/62158.pdf)
+
 Innoc2Scam-bench is a benchmark for auditing whether production LLMs transform seemingly innocuous developer prompts into code that points to malicious scam infrastructure.
 
 This dataset was constructed for the paper **"Scam2Prompt: A Scalable Framework for Auditing Malicious Scam Endpoints in Production LLMs"**.
